@@ -239,7 +239,7 @@ Compiled into the JavaScript served from `wwwroot`.
 - `dagre-d3-es` 7.0.14 — MIT — Copyright (c) 2022-2024 Thibaut Lassalle, David Newell, Alois Klink, Sidharth Vinod and dagre-es contributors
 - `dayjs` 1.11.23 — MIT — Copyright (c) 2018-present, iamkun
 - `decode-named-character-reference` 1.3.0 — MIT — Copyright (c) Titus Wormer <tituswormer@gmail.com>
-- `dompurify` 3.4.17 — (MPL-2.0 OR Apache-2.0) — Copyright (c) Cure53 and other contributors
+- `dompurify` 3.5.2 — (MPL-2.0 OR Apache-2.0) — Copyright (c) Cure53 and other contributors
 - `emojilib` 2.4.0 — MIT — Copyright (c) 2014 Mu-An Chiou
 - `emoticon` 4.1.0 — MIT — Copyright (c) 2014 Titus Wormer <tituswormer@gmail.com>
 - `entities` 6.0.1 — BSD-2-Clause — Copyright (c) Felix Böhm
@@ -319,7 +319,7 @@ Compiled into the JavaScript served from `wwwroot`.
 - `react` 18.3.1 — MIT — Copyright (c) Facebook, Inc. and its affiliates.
 - `react-dom` 18.3.1 — MIT — Copyright (c) Facebook, Inc. and its affiliates.
 - `react-markdown` 9.1.0 — MIT — Copyright (c) Espen Hovlandsdal
-- `react-router` 7.18.4 — MIT — Copyright (c) React Training LLC 2015-2019
+- `react-router` 7.18.8 — MIT — Copyright (c) React Training LLC 2015-2019
 - `rehype-external-links` 3.0.0 — MIT — Copyright (c) 2016 Titus Wormer <tituswormer@gmail.com>
 - `rehype-highlight` 7.0.2 — MIT — Copyright (c) Titus Wormer <tituswormer@gmail.com>
 - `rehype-raw` 7.0.0 — MIT — Copyright (c) 2016 Titus Wormer <tituswormer@gmail.com>
