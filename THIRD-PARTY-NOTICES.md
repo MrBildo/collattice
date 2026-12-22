@@ -242,7 +242,7 @@ Compiled into the JavaScript served from `wwwroot`.
 - `dompurify` 3.5.2 — (MPL-2.0 OR Apache-2.0) — Copyright (c) Cure53 and other contributors
 - `emojilib` 2.4.0 — MIT — Copyright (c) 2014 Mu-An Chiou
 - `emoticon` 4.1.0 — MIT — Copyright (c) 2014 Titus Wormer <tituswormer@gmail.com>
-- `entities` 6.0.1 — BSD-2-Clause — Copyright (c) Felix Böhm
+- `entities` 9.0.0 — BSD-2-Clause — Copyright (c) Felix Böhm
 - `es-toolkit` 1.52.0 — MIT — Copyright (c) 2024 Viva Republica, Inc.
 - `escape-string-regexp` 5.0.0 — MIT — Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
 - `estree-util-is-identifier-name` 3.0.0 — MIT — Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
@@ -251,7 +251,7 @@ Compiled into the JavaScript served from `wwwroot`.
 - `hast-util-from-parse5` 8.0.3 — MIT — Copyright (c) Titus Wormer <tituswormer@gmail.com>
 - `hast-util-is-element` 3.0.0 — MIT — Copyright (c) 2016 Titus Wormer <tituswormer@gmail.com>
 - `hast-util-parse-selector` 4.0.0 — MIT — Copyright (c) 2016 Titus Wormer <tituswormer@gmail.com>
-- `hast-util-raw` 9.1.0 — MIT — Copyright (c) Titus Wormer <tituswormer@gmail.com>
+- `hast-util-raw` 9.2.2 — MIT — Copyright (c) Titus Wormer <tituswormer@gmail.com>
 - `hast-util-sanitize` 5.0.2 — MIT — Copyright (c) Titus Wormer <tituswormer@gmail.com>
 - `hast-util-to-jsx-runtime` 2.3.6 — MIT — Copyright (c) Titus Wormer <tituswormer@gmail.com>
 - `hast-util-to-parse5` 8.0.1 — MIT — Copyright (c) Titus Wormer <tituswormer@gmail.com>
@@ -314,7 +314,7 @@ Compiled into the JavaScript served from `wwwroot`.
 - `micromark-util-sanitize-uri` 2.0.1 — MIT — Copyright (c) Titus Wormer <tituswormer@gmail.com>
 - `micromark-util-subtokenize` 2.1.0 — MIT — Copyright (c) Titus Wormer <tituswormer@gmail.com>
 - `node-emoji` 2.2.0 — MIT — Copyright (c) 2014-2023 Daniel Bugl
-- `parse5` 7.3.0 — MIT — Copyright (c) 2013-2019 Ivan Nikulin (ifaaan@gmail.com, https://github.com/inikulin)
+- `parse5` 8.1.1 — MIT — Copyright (c) 2013-2019 Ivan Nikulin (ifaaan@gmail.com, https://github.com/inikulin)
 - `property-information` 7.2.0 — MIT — Copyright (c) Titus Wormer <mailto:tituswormer@gmail.com>
 - `react` 18.3.1 — MIT — Copyright (c) Facebook, Inc. and its affiliates.
 - `react-dom` 18.3.1 — MIT — Copyright (c) Facebook, Inc. and its affiliates.
