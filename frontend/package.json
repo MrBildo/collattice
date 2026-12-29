@@ -21,7 +21,7 @@
     "@tanstack/query-sync-storage-persister": "^5.104.0",
     "@tanstack/react-query": "^5.104.0",
     "@tanstack/react-query-persist-client": "^5.104.0",
-    "axios": "^1.20.0",
+    "axios": "^1.23.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lucide-react": "^0.577.0",
@@ -75,7 +75,7 @@
       "katex": "^0.18.10"
     },
     "@tailwindcss/typography": {
-      "postcss-selector-parser": "^7.1.6"
+      "postcss-selector-parser": "^7.1.8"
     }
   }
 }
