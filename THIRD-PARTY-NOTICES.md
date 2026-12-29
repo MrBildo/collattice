@@ -201,7 +201,7 @@ Compiled into the JavaScript served from `wwwroot`.
 - `@tanstack/react-query-persist-client` 5.104.0 — MIT — Copyright (c) 2021-present Tanner Linsley
 - `@ungap/structured-clone` 1.4.0 — ISC — Copyright (c) 2021, Andrea Giammarchi, @WebReflection
 - `@upsetjs/venn.js` 2.0.0 — MIT — Copyright (c) 2013 Ben Frederickson
-- `axios` 1.20.0 — MIT — Copyright (c) 2014-present Matt Zabriskie & Collaborators
+- `axios` 1.23.0 — MIT — Copyright (c) 2014-present Matt Zabriskie & Collaborators
 - `bail` 2.0.2 — MIT — Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com>
 - `ccount` 2.0.1 — MIT — Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com>
 - `char-regex` 1.0.2 — MIT — Copyright (c) 2019 Richie Bendall
@@ -243,7 +243,7 @@ Compiled into the JavaScript served from `wwwroot`.
 - `emojilib` 2.4.0 — MIT — Copyright (c) 2014 Mu-An Chiou
 - `emoticon` 4.1.0 — MIT — Copyright (c) 2014 Titus Wormer <tituswormer@gmail.com>
 - `entities` 9.0.0 — BSD-2-Clause — Copyright (c) Felix Böhm
-- `es-toolkit` 1.52.0 — MIT — Copyright (c) 2024 Viva Republica, Inc.
+- `es-toolkit` 1.54.0 — MIT — Copyright (c) 2024 Viva Republica, Inc.
 - `escape-string-regexp` 5.0.0 — MIT — Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
 - `estree-util-is-identifier-name` 3.0.0 — MIT — Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
 - `extend` 3.0.2 — MIT — Copyright (c) 2014 Stefan Thomas
